@@ -10,3 +10,6 @@ Service pages: services/<name>.html (one per service). Edit the text and replace
 Shared styles: css/style.css.
 
 Pages: index.html, services.html (all services), patient-info.html, services/<name>.html (one per service).
+
+© 2026 Able Dental. All rights reserved.
+Website design and code by Quang Nguyen. Content, logo and photos belong to Able Dental or their respective owners.
